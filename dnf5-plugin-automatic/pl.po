@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
-"PO-Revision-Date: 2026-12-05 08:11+0000\n"
+"PO-Revision-Date: 2026-12-12 11:10+0000\n"
 "Last-Translator: Tomasz Bojanowski <tomasz@bojanowski.me>\n"
 "Language-Team: Polish <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-automatic/pl/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: automatic.cpp:229
 msgid ""
@@ -97,7 +97,7 @@ msgstr "Nieznany emiter raportów dla dnf5 automatic: „{}”."
 #: automatic.cpp:523
 #, c++-format
 msgid "Failed to send email: {}"
-msgstr ""
+msgstr "Nie udało się wysłać wiadomości e-mail: {}"
 
 #: automatic.cpp:537
 #, c++-format
@@ -144,9 +144,9 @@ msgstr "[{}] dnf5-automatic: {}"
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr ""
+msgstr "Polecenie wysyłania poczty zostało zakończone sygnałem {}"
 
 #: emitters.cpp:191
 #, c++-format
 msgid "Mail command exited with status {}"
-msgstr ""
+msgstr "Polecenie wysyłania poczty zakończyło działanie ze stanem {}"
