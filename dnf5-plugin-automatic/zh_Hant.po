@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Skyter Lin <linskyter@gmail.com>, 2026.
+# hsu zangmen <chzang55@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-28 02:24+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/dnf5/dnf5-plugin-automatic/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -16,32 +17,33 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: automatic.cpp:229
 msgid ""
 "An alternative CLI to 'dnf upgrade' suitable to be executed automatically "
 "and regularly."
-msgstr ""
+msgstr "一款可替代「dnf upgrade」的命令列介面工具，適合用於自動且定期執行。"
 
 #: automatic.cpp:235
 msgid "Apply random delay before execution."
-msgstr ""
+msgstr "在執行前加入隨機延遲。"
 
 #: automatic.cpp:240
 msgid "Automatically download updated packages"
-msgstr ""
+msgstr "自動下載已更新的軟體包"
 
 #: automatic.cpp:247
 msgid "Do not automatically download updated packages"
-msgstr ""
+msgstr "請勿自動下載更新的軟體包"
 
 #: automatic.cpp:256
 msgid "Automatically install downloaded updates"
-msgstr ""
+msgstr "自動安裝已下載的更新"
 
 #: automatic.cpp:263
 msgid "Do not automatically install downloaded updates"
-msgstr ""
+msgstr "請勿自動安裝已下載的更新"
 
 #: automatic.cpp:316
 #, c++-format
@@ -49,95 +51,97 @@ msgid ""
 "Warning: Configuration file location \"{}\" for dnf automatic is deprecated. "
 "See dnf5-automatic(8) for details."
 msgstr ""
+"警告：dnf automatic 的組態設定檔位置「{}」已不再建議使用。詳情請參閱 dnf5-"
+"automatic(8)。"
 
 #: automatic.cpp:382
 #, c++-format
 msgid ""
 "The \"email\" emitter is configured but the installed libcurl does not "
 "support the {} protocol."
-msgstr ""
+msgstr "「電子郵件」發送器已設定完成，但已安裝的 libcurl 不支援 {} 協定。"
 
 #: automatic.cpp:425
 msgid "Resolved transaction:"
-msgstr ""
+msgstr "已解決的處理事項："
 
 #: automatic.cpp:454
 msgid "Downloading packages:"
-msgstr ""
+msgstr "正在下載套件："
 
 #: automatic.cpp:464
 msgid "Packages downloaded."
-msgstr ""
+msgstr "軟體包已下載。"
 
 #: automatic.cpp:467
 msgid "Running transaction:"
-msgstr ""
+msgstr "正在執行的處理事項："
 
 #: automatic.cpp:481
 msgid "Transaction finished."
-msgstr ""
+msgstr "處理事項已完成。"
 
 #: automatic.cpp:483
 msgid "Transaction failed: "
-msgstr ""
+msgstr "處理事項失敗： "
 
 #: automatic.cpp:517
 #, c++-format
 msgid "Unknown report emitter for dnf5 automatic: \"{}\"."
-msgstr ""
+msgstr "dnf5 自動模式下出現未知報告發送者：「{}」。"
 
 #: automatic.cpp:523
 #, c++-format
 msgid "Failed to send email: {}"
-msgstr ""
+msgstr "發送電子郵件失敗：{}"
 
 #: automatic.cpp:537
 #, c++-format
 msgid "Error: reboot command returned nonzero exit code: {}"
-msgstr ""
+msgstr "錯誤：reboot 指令返回非零結束代碼：{}"
 
 #: emitters.cpp:69
 msgid "No new upgrades available."
-msgstr ""
+msgstr "目前沒有新的升級版本。"
 
 #: emitters.cpp:73
 #, c++-format
 msgid "{} packages can be upgraded."
-msgstr ""
+msgstr "{} 軟體包可以進行升級。"
 
 #: emitters.cpp:76
 #, c++-format
 msgid "{} new upgrades have been downloaded."
-msgstr ""
+msgstr "{} 已下載新的升級項目。"
 
 #: emitters.cpp:79
 #, c++-format
 msgid "{} new upgrades have been installed."
-msgstr ""
+msgstr "{} 已安裝新的升級項目。"
 
 #: emitters.cpp:87
 msgid "Failed to check for upgrades."
-msgstr ""
+msgstr "無法檢查是否有更新。"
 
 #: emitters.cpp:90
 msgid "Failed to download upgrades."
-msgstr ""
+msgstr "無法下載更新。"
 
 #: emitters.cpp:93
 msgid "Failed to install upgrades."
-msgstr ""
+msgstr "無法安裝更新。"
 
 #: emitters.cpp:148 emitters.cpp:198
 #, c++-format
 msgid "[{}] dnf5-automatic: {}"
-msgstr ""
+msgstr "[{}] dnf5-automatic: {}"
 
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr ""
+msgstr "Mail 指令因訊號 {} 而終止"
 
 #: emitters.cpp:191
 #, c++-format
 msgid "Mail command exited with status {}"
-msgstr ""
+msgstr "Mail 指令以狀態 {} 結束執行"
