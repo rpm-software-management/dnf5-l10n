@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Shihfu Juan <xlion@xlion.tw>, 2025, 2026.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2025, 2026.
 # madomado nuko <mado@fyralabs.com>, 2025.
 # Skyter Lin <linskyter@gmail.com>, 2026.
@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-11-03 09:49+0000\n"
-"Last-Translator: Skyter Lin <linskyter@gmail.com>\n"
+"PO-Revision-Date: 2026-12-28 02:24+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/libdnf5/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: advisory/advisory.cpp:81
 #, c++-format
@@ -446,6 +446,8 @@ msgid ""
 "Exceeded installonly_limit ({0}): found {1} installed: '{2}'. You can use "
 "'remove --oldinstallonly'."
 msgstr ""
+"超過 installonly_limit ({0})：發現已安裝 {1} 個：'{2}'。您可以使用 'remove --"
+"oldinstallonly'。"
 
 #: base/solver_problems.cpp:41
 #, c++-format
@@ -716,7 +718,7 @@ msgstr "簽章驗證失敗。"
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
-msgstr ""
+msgstr "由於系統 repository 自載入以來已發生變更，因此此處理事項已不再有效。"
 
 #: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
