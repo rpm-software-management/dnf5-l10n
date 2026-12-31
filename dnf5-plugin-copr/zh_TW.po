@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-07 06:18+0000\n"
+"PO-Revision-Date: 2026-12-31 01:53+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-copr/zh_TW/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: copr.cpp:48
 msgid "Copr hub (the web-UI/API server) hostname"
@@ -53,6 +53,8 @@ msgid ""
 "vendor_change config: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"vendor_change 設定：值「{}」無效（預期值應為「auto」、「to-repo」、「from-"
+"repo」或布林值）"
 
 #: copr_constants.hpp:27
 msgid ""
@@ -60,19 +62,6 @@ msgid ""
 msgstr "管理 Copr 軟體庫（使用者/社群/第三方提供的附加元件）"
 
 #: copr_constants.hpp:29
-#, fuzzy
-#| msgid ""
-#| "Enabling a Copr repository. Please note that this repository is not part\n"
-#| "of the main distribution, and quality may vary.\n"
-#| "\n"
-#| "The Fedora Project does not exercise any power over the contents of\n"
-#| "this repository beyond the rules outlined in the Copr FAQ at\n"
-#| "<https://docs.pagure.org/copr.copr/user_documentation.html#what-i-can-"
-#| "build-in-copr>,\n"
-#| "and packages are not held to any quality or security level.\n"
-#| "\n"
-#| "Please do not file bug reports about these packages in Fedora\n"
-#| "Bugzilla. In case of problems, contact the owner of this repository.\n"
 msgid ""
 "Enabling a Copr repository. Please note that this repository is not part\n"
 "of the main distribution, and quality may vary.\n"
@@ -86,18 +75,18 @@ msgid ""
 "Please do not file bug reports about these packages in Fedora\n"
 "Bugzilla. In case of problems, contact the owner of this repository.\n"
 msgstr ""
-"啟用 Copr 軟體庫。請注意，此軟體庫並非主要散布版的一部分，\n"
-"在品質管控部分可能會有所差異。\n"
+"啟用 Copr 軟體庫。請注意，此軟體庫並非\n"
+"主要發行版的一部分，其品質可能有所差異。\n"
 "\n"
-"除了在\n"
-"<https://docs.pagure.org/copr.copr/user_documentation.html#what-i-can-build-"
-"in-copr> \n"
-"的 Copr 常見問題所列出的規則之外，\n"
-"Fedora 專案對這個軟體庫的內容不行使任何權力，\n"
-"軟體包的品質或安全等級也不受任何限制。\n"
+"Fedora 專案對此軟體庫的內容\n"
+"並無任何控制權，僅限於 Copr 常見問題解答（FAQ）中所述的規則，詳見\n"
+"<https://docs.copr.fedorainfracloud.org/user_documentation.html#what-i-can-"
+"build-in-copr>\n"
+"所概述的規則之外，對本軟體庫的內容不具任何管轄權，且軟體包不需符合任何品質或"
+"安全性標準。\n"
 "\n"
-"請不要在 Fedora Bugzilla 中提交有關這些軟體包的錯誤報告。\n"
-"如有問題，請聯絡此軟體庫的擁有者。\n"
+"請勿在 Fedora\n"
+"Bugzilla 中針對這些套件提交錯誤報告。若遇到問題，請聯絡此軟體庫的所有者。\n"
 
 #: copr_constants.hpp:41
 #, c++-format
@@ -142,38 +131,38 @@ msgstr ""
 #: copr_enable.cpp:70
 #, c++-format
 msgid "Failed to save vendor policy file '{}': {}"
-msgstr ""
+msgstr "無法儲存供應商政策檔案「{}」：{}"
 
 #: copr_enable.cpp:73
 #, c++-format
 msgid "Saved vendor policy file: {}\n"
-msgstr ""
+msgstr "已儲存的供應商政策檔案：{}\n"
 
 #: copr_enable.cpp:83
 msgid ""
 "allow packages from these repositories to replace an already installed "
 "package from a different vendor"
-msgstr ""
+msgstr "允許來自這些軟體庫的軟體包取代已安裝的、來自其他供應商的軟體包"
 
 #: copr_enable.cpp:87
 msgid ""
 "allow a package installed from these repositories to be replaced by a "
 "package from a different vendor"
-msgstr ""
+msgstr "允許將從這些軟體庫安裝的軟體包，替換為來自其他供應商的軟體包"
 
 #: copr_enable.cpp:90
 msgid "allow a vendor change in both directions"
-msgstr ""
+msgstr "允許供應商在兩個方向上進行變更"
 
 #: copr_enable.cpp:92
 msgid "do not allow a vendor change in either direction"
-msgstr ""
+msgstr "不允許供應商在任何方向上進行變更"
 
 #: copr_enable.cpp:143
 #, c++-format
 msgid ""
 "Using --vendor-change for the repositories enabled by this command: {}\n"
-msgstr ""
+msgstr "對此命令所啟用的軟體庫使用 --vendor-change：{}\n"
 
 #: copr_enable.cpp:148
 #, c++-format
@@ -182,6 +171,9 @@ msgid ""
 "for the\n"
 "repositories enabled by this command: {}\n"
 msgstr ""
+"針對此指令啟用的軟體庫，使用 Copr 設定中的供應商變更組態設定（或其預設值）"
+"：\n"
+"{}\n"
 
 #: copr_enable.cpp:154
 msgid ""
@@ -189,36 +181,43 @@ msgid ""
 "replace, or be replaced by, packages from a different vendor during package\n"
 "replacement (upgrade/downgrade/reinstall) operations:\n"
 msgstr ""
+"透過此命令啟用的軟體庫中的軟體包，可在套件\n"
+"替換（升級／降級／重新安裝）操作期間，\n"
+"被允許替換其他供應商的軟體包，或被其替換：\n"
 
 #: copr_enable.cpp:157
 msgid "  1. Do not allow a vendor change in either direction\n"
-msgstr ""
+msgstr "  1. 不得允許供應商在任何方向上進行變更\n"
 
 #: copr_enable.cpp:159
 msgid ""
 "  2. Allow packages from the repositories enabled by this command to\n"
 "     replace an already installed package from a different vendor\n"
 msgstr ""
+"  2. 允許來自此命令所啟用軟體庫的軟體包\n"
+"     取代來自其他供應商的已安裝軟體包\n"
 
 #: copr_enable.cpp:162
 msgid ""
 "  3. Allow a package installed from the repositories enabled by this\n"
 "     command to be replaced by a package from a different vendor\n"
 msgstr ""
+"  3. 允許由此\n"
+"     指令啟用的套件庫所安裝的軟體包，被來自其他供應商的軟體包所取代\n"
 
 #: copr_enable.cpp:164
 msgid ""
 "  4. Allow both of the above (vendor change allowed in both directions)\n"
-msgstr ""
+msgstr "  4. 允許上述兩種情況（允許在兩個方向上更換供應商）\n"
 
 #: copr_enable.cpp:176
 #, c++-format
 msgid "Enter your choice [1-4, default {}]: "
-msgstr ""
+msgstr "請輸入您的選擇 [1-4，預設值 {}]： "
 
 #: copr_enable.cpp:193
 msgid "Invalid choice, please enter a number between 1 and 4.\n"
-msgstr ""
+msgstr "選項無效，請輸入 1 至 4 之間的數字。\n"
 
 #: copr_enable.cpp:202
 msgid ""
@@ -227,6 +226,8 @@ msgid ""
 "The vendor change policy is saved, but will only be enforced once this "
 "option is changed to false.\n"
 msgstr ""
+"警告：allow_vendor_change 目前設定為 true，允許所有供應商變更。\n"
+"供應商變更政策已儲存，但僅在將此選項變更為 false 後才會生效。\n"
 
 #: copr_enable.cpp:230
 #, c++-format
@@ -253,6 +254,11 @@ msgid ""
 "\"false\" allows neither; \"auto\" (the default) follows the global "
 "allow_vendor_change setting."
 msgstr ""
+"允許針對此命令所啟用的軟體庫中的軟體包變更供應商，且不進行互動式確認。\"to-"
+"repo\" 允許來自這些軟體庫的軟體包取代來自其他供應商的已安裝軟體包；\"from-"
+"repo\" 允許來自這些軟體庫的已安裝軟體包被其他供應商的軟體包取代；\"true\" 同"
+"時允許這兩種情況；\"false\" 均不允許；\"auto\"（預設值）則遵循全域設定 "
+"allow_vendor_change。"
 
 #: copr_enable.cpp:270
 #, c++-format
@@ -260,6 +266,8 @@ msgid ""
 "--vendor-change: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"--vendor-change：值「{}」無效（預期值應為「auto」、「to-repo」、「from-repo」"
+"或布林值）"
 
 #: copr_list.cpp:53
 msgid "list Copr repositories"
@@ -335,7 +343,7 @@ msgstr "無法移除"
 #: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
-msgstr ""
+msgstr "copr：repository id「{}」無效：出現意外字元「{}」"
 
 #: copr_repo.cpp:561
 #, c++-format
@@ -357,23 +365,22 @@ msgstr "Repo ID '{}' 不屬於 '{}' repofile"
 #: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
-msgstr ""
+msgstr "無法更新供應商政策檔案「{}」：{}"
 
 #: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
-msgstr ""
+msgstr "供應商政策檔案已更新：{}"
 
 #: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
-msgstr ""
+msgstr "無法移除供應商政策檔案「{}」：{}"
 
 #: copr_repo.cpp:675
-#, fuzzy, c++-format
-#| msgid "Removing old config file '{}'"
+#, c++-format
 msgid "Removed vendor policy file: {}"
-msgstr "移除舊的組態檔 '{}'"
+msgstr "已移除供應商政策檔案：{}"
 
 #: copr_repo.cpp:699
 #, c++-format
