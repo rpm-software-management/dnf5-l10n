@@ -1,45 +1,47 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# naly zzwd <xeanhort007@gmail.com>, 2026.
+# naly zzwd <xeanhort007@gmail.com>, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2027-01-01 02:03+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/dnf5/"
+"libdnf5-plugin-expired-pgp-keys/ca/>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: expired-pgp-keys.cpp:105
 #, c++-format
 msgid "The following OpenPGP key (0x{}) is about to be removed:"
-msgstr ""
+msgstr "La següent clau OpenPGP (0x{}) està a punt de suprimir-se:"
 
 #: expired-pgp-keys.cpp:111
 #, c++-format
 msgid "Expired on {}"
-msgstr ""
+msgstr "Va caducar el {}"
 
 #: expired-pgp-keys.cpp:112
 #, c++-format
 msgid " Reason     : {}\n"
-msgstr ""
+msgstr " Raó        : {}\n"
 
 #: expired-pgp-keys.cpp:115
 #, c++-format
 msgid " UserID     : \"{}\"\n"
-msgstr ""
+msgstr " ID d'usuari: \"{}\"\n"
 
 #: expired-pgp-keys.cpp:117
 #, c++-format
 msgid " Fingerprint: {}\n"
-msgstr ""
+msgstr " Empremta   : {}\n"
 
 #: expired-pgp-keys.cpp:123
 msgid ""
@@ -47,18 +49,24 @@ msgid ""
 "It is recommended to remove the expired key to allow importing\n"
 "an updated key. This might leave already installed packages unverifiable."
 msgstr ""
+"Per tant, la instal·lació de paquets signats amb aquesta clau fallarà.\n"
+"Es recomana suprimir la clau caducada per permetre la importació\n"
+"d'una clau actualitzada. Això pot fer que els paquets ja instal·lats no es "
+"puguin verificar."
 
 #: expired-pgp-keys.cpp:128
 msgid "The system will now proceed with removing the key."
-msgstr ""
+msgstr "Ara el sistema procedirà a suprimir la clau."
 
 #: expired-pgp-keys.cpp:145
 #, c++-format
 msgid "Key 0x{} was successfully removed."
-msgstr ""
+msgstr "La clau 0x{} s'ha suprimit correctament."
 
 #: expired-pgp-keys.cpp:338
 msgid ""
 "The application requested to abort the operation when asked whether to "
 "remove the expired OpenPGP key."
 msgstr ""
+"L'aplicació ha demanat d'interrompre l'operació quan se li ha preguntat si "
+"s'havia de suprimir la clau OpenPGP caducada."
